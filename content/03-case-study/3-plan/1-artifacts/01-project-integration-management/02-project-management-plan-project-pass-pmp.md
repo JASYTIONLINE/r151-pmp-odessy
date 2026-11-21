@@ -389,4 +389,4 @@ These references remain in their respective folders and are authoritative contro
 ## Quick Links
 1. [Site Map](6-site-map.md)
 2. [PMP Interactive Glossary](5-glossary.md)
-3. [JASYTI's Project Pass PMP - Home](index.md)
+3. [JASYTI's Project Pass PMP - Home](content/03-case-study/3-plan/1-artifacts/01-project-integration-management/index.md)

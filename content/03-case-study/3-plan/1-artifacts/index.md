@@ -90,4 +90,4 @@ Here you will find all the documents created during the planning of Project Pass
 - [3. Go Through the Lore Door](04-the-lore-door/index.md)
 - [4. Explore Your Bonus Material](05-bonus/index.md)
 - [5. Explore the PMP Interactive Glossary](5-glossary.md)
-- [6. JASYTI's Project Pass PMP - Home](index.md)
+- [6. JASYTI's Project Pass PMP - Home](content/03-case-study/3-plan/1-artifacts/index.md)

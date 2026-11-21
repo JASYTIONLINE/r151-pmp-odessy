@@ -30,7 +30,7 @@ Each subfolder represents a concept turned into rhythm — a tool to help you *r
 
 ---
 
-[[index|← Back to Project Pass PMP Home]]
+[[content/06-music/men-of-motivation/index|← Back to Project Pass PMP Home]]
 
 ---
 [[#6 The Music of PMP|Back to the Top]]

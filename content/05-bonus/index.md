@@ -40,8 +40,8 @@ External Environmental Factors and Organizational Process Assets  are similar bu
 4. [Inputs, Tools, Techniques, and Outputs (ITTOs)](05-bonus/4-ittos/index.md)
 5. [PMBOK Concepts](05-bonus/5-pmbok/index.md)
 ##  Main Categories
-1. [JASYTI's Project Pass PMP - Home](index.md)
-2. [Welcome Center](01-welcome/index.md)
+1. [JASYTI's Project Pass PMP - Home](content/05-bonus/index.md)
+2. [Welcome Center](content/01-welcome/index.md)
 3. [Structured Exam Prep Course](02-structured/index.md)
 4. [Case Review - Project Pass PMP](03-case-study/index.md)
 5. [Go Through the Lore Door](04-the-lore-door/index.md)

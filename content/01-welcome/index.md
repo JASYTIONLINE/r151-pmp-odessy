@@ -24,8 +24,8 @@ shortcode: "[idx]"
 4. [PMP Interactive Glossary](5-glossary.md)
 5. [Site Map](6-site-map.md)
 ##  Main Categories
-1. [JASYTI's Project Pass PMP - Home](index.md)
-2. [Welcome Center](01-welcome/index.md)
+1. [JASYTI's Project Pass PMP - Home](content/01-welcome/index.md)
+2. [Welcome Center](content/01-welcome/index.md)
 3. [Structured Exam Prep Course](02-structured/index.md)
 4. [Case Review - Project Pass PMP](03-case-study/index.md)
 5. [Go Through the Lore Door](04-the-lore-door/index.md)

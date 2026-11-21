@@ -3411,4 +3411,4 @@ Milestones co[[glossary-files/90-glossary#gloss-milestone|Milestone]]l [[glossar
 5. [Site Map](6-site-map.md)
 ## Quick Links
 
--  [[JASYTI's Project Pass PMP - Home](index.md)
+-  [[JASYTI's Project Pass PMP - Home](content/01-welcome/index.md)

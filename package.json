@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "rehype-attr": "^4.1.1",
+    "remark-directive": "^4.0.0"
+  }
+}

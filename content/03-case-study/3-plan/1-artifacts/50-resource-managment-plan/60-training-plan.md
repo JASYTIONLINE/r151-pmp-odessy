@@ -92,4 +92,4 @@ This document outlines any training or onboarding required for project contribut
 - [[50-team-charter|Team Charter]]
 - [[60-training-plan|Training Plan]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/50-resource-managment-plan/index|Project PASS PMP – Home]]

@@ -64,7 +64,7 @@ Every PMI term, every acronym, every concept—explained in plain English and li
 ---
 [[#Welcome Center Navigation Section|Back to Top]]
 ## Welcome Center
-- [Visit the Welcome Center](01-welcome/index.md)
+- [Visit the Welcome Center](content/01-welcome/index.md)
 - [Meet the Team](1-team-pmp.md) 
 - [Review the Site Map](6-site-map.md)
 - [Explore the PMP Interactive Glossary](5-glossary.md)

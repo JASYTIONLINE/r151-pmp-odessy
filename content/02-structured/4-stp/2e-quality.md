@@ -22,4 +22,4 @@ Title: 2e. Quality
 ## Quick Links
 1. [Glossary](5-glossary.md)
 2. [Site Map](6-site-map.md)
-3. [JASYTI's Project Pass PMP   - Home](index.md)
+3. [JASYTI's Project Pass PMP   - Home](content/02-structured/4-stp/index.md)

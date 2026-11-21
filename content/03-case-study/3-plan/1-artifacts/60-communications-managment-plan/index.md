@@ -68,4 +68,4 @@ A chronological record of significant communication events, decisions, requests,
 - [[30-pro-communications-collaboration-index|Collaboration Platform Procedure]]
 - [[40-log-communications|Communications Log]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/60-communications-managment-plan/index|Project PASS PMP – Home]]

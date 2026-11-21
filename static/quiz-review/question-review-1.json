@@ -1,0 +1,35 @@
+{
+  "uniqueId": "qa-00001",
+  "questionNarrative": "Which organization structure is a combination of all structures? A. Tight Matrix B. Strong Matrix C. Composite",
+  "explanation": "A composite organization structure combines features of functional, matrix, and projectized structures. It is often used in large or complex organizations for flexibility. Tight Matrix refers to team colocation, not structure. Strong Matrix emphasizes project manager authority but is not a combination of all structures.",
+  "examCue": "The phrase 'combination of all structures' directly points to Composite.",
+  "dte": "3.2.1"
+},
+{
+  "uniqueId": "qa-00002",
+  "questionNarrative": "You receive approval from the change control board for a newly requested feature during execution. What should be the immediate next step? A. Start work immediately B. Ascertain the impact of the change to scope, schedule, and cost C. Perform Quality Assurance D. Make sure the scope and schedule baselines are updated before implementation",
+  "explanation": "Once a change is approved by the CCB, the next step is to update scope, schedule, and cost baselines. Work should not begin until baselines reflect the approved changes.",
+  "examCue": "The phrase 'received approval' tells you you're past impact analysis — it's time to update baselines.",
+  "dte": "4.5.3"
+},
+{
+  "uniqueId": "qa-00003",
+  "questionNarrative": "You find that many defects could have been avoided with a checklist. You create one to prevent future issues. What is this an example of? A. Corrective Action B. Preventive Action C. Defect Repair D. Quality Control",
+  "explanation": "Creating a checklist to prevent future issues is preventive action. It addresses the root cause before defects occur. Corrective action fixes existing problems. Defect repair fixes actual deliverables. Quality control monitors output but doesn't prevent defects.",
+  "examCue": "The goal is prevention — acting before problems recur points to Preventive Action.",
+  "dte": "4.6.2"
+},
+{
+  "uniqueId": "qa-00004",
+  "questionNarrative": "You discover the previous PM signed several Cost Plus Fixed Fee contracts. Why are you concerned? A. All risk is now with the seller B. Contracts should always be Time and Material C. Seller has no motivation to control cost and cost could spiral D. Contracts should always be Fixed Price",
+  "explanation": "In CPFF contracts, the seller is reimbursed for all costs plus a fixed fee, so there's no incentive to minimize costs. This can lead to uncontrolled spending. The buyer assumes most of the cost risk.",
+  "examCue": "'Seller has no motivation to control cost' describes Cost Plus Fixed Fee risk structure.",
+  "dte": "4.3.16"
+},
+{
+  "uniqueId": "qa-00005",
+  "questionNarrative": "In an adaptive project, when does coaching typically happen for the whole team? (Choose two) A. During sprint planning B. Daily stand-up C. Sprint review",
+  "explanation": "Coaching happens during Sprint Planning (to support planning discussions) and Sprint Review (to reflect on progress and next steps). Daily stand-up is a short sync and not used for coaching.",
+  "examCue": "The phrase 'coaching for the whole team' aligns with collaborative, reflective events — Planning and Review.",
+  "dte": "3.1.4"
+}

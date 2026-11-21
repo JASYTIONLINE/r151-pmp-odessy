@@ -41,7 +41,7 @@ It bridges **Communications (60)** and **Quality (40)** — the former provides 
 | **[20-pro-knowledge-capture-workflow.md](20-pro-knowledge-capture-workflow.md)** | Procedural steps for capturing and validating new knowledge assets. |
 | **[30-std-knowledge-types.md](30-std-knowledge-types.md)** | Classification standard defining reference, procedural, contextual, reusable, and retrospective knowledge types. |
 | **[40-log-knowledge-contributions.md](40-log-knowledge-contributions.md)** | The official ledger — records who contributed what, when, and how knowledge was reused. |
-| **[index.md](index.md)** | Navigation and reading order for this folder. |
+| **[index.md](content/03-case-study/3-plan/1-artifacts/60-communications-managment-plan/20-knowledge-management-plan/index.md)** | Navigation and reading order for this folder. |
 
 ---
 
@@ -112,7 +112,7 @@ The Knowledge Management System is successful when:
 2. [Knowledge Capture Workflow (20)](20-pro-knowledge-capture-workflow.md)  
 3. [Knowledge Types Standard (30)](30-std-knowledge-types.md)  
 4. [Knowledge Contribution Log (40)](40-log-knowledge-contributions.md)  
-5. [Index](index.md)  
+5. [Index](content/03-case-study/3-plan/1-artifacts/60-communications-managment-plan/20-knowledge-management-plan/index.md)  
 
 ---
 

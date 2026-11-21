@@ -58,7 +58,7 @@ PACE ensures we always know the *next move* when a channel fails — a direct qu
 | **[20-pol-communications-pace.md.md](20-pol-communications-pace.md.md)** | The PACE policy — defines channel hierarchy, continuity protocols, and backup procedures. |
 | **[30-pro-communications-collaboration-index.md](30-pro-communications-collaboration-index.md)** | The operational playbook — documents which tools we use (Pumble, Jitsi, Trello, Drive, GitHub) and how they interact. |
 | **[40-log-communications.md](40-log-communications.md)** | The accountability ledger — logs major messages, meetings, decisions, and communication failures for traceability. |
-| **[index.md](index.md)** | Quick navigation and reading order for the folder. |
+| **[index.md](content/03-case-study/3-plan/1-artifacts/60-communications-managment-plan/index.md)** | Quick navigation and reading order for the folder. |
 
 ---
 
@@ -128,7 +128,7 @@ The Communications system is working when:
 2. [PACE Policy (20)](20-pol-communications-pace.md.md)  
 3. [Collaboration Procedure (30)](30-pro-communications-collaboration-index.md)  
 4. [Communications Log (40)](40-log-communications.md)  
-5. [Index](index.md)  
+5. [Index](content/03-case-study/3-plan/1-artifacts/60-communications-managment-plan/index.md)  
 
 ---
 
@@ -152,4 +152,4 @@ The Communications system is working when:
 - [[30-pro-communications-collaboration-index|Collaboration Platform Procedure]]
 - [[40-log-communications|Communications Log]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/60-communications-managment-plan/index|Project PASS PMP – Home]]

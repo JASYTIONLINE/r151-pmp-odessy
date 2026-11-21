@@ -218,4 +218,4 @@ All corrective actions must preserve schedule cadence and be validated by a foll
 - [[44-continuous-improvement-plan|Continuous Improvement Plan]]
 - [[03-case-study/3-plan/1-artifacts/40-quality-management-plan/80-writers-room/index|Writers Room – Index]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/40-quality-management-plan/index|Project PASS PMP – Home]]

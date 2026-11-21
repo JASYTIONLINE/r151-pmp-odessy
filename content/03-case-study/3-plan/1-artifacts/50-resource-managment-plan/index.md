@@ -73,4 +73,4 @@ Identifies required onboarding, skill gaps, and learning needed to support succe
 - [[50-team-charter|Team Charter]]
 - [[60-training-plan|Training Plan]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/50-resource-managment-plan/index|Project PASS PMP – Home]]

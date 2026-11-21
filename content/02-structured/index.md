@@ -40,8 +40,8 @@ Or your money back.
 9. [Prepare for the PMP Exam: ](02-structured/9-test-prep/index.md) Passing the PMP Exam is not just about knowing all the fact. Learn valuable insight in how to prepare for and sit the exam.
 10. [Practice, Practice, Practice: ](02-structured/10-quiz/index.md) It is time to Fail Forward.  Don't wait until you think you can pass to start practicing the exam.  Each Question you get wrong provides valuable feedback.  Take a practice test today.
 ##  Main Categories
-1. [JASYTI's Project Pass PMP - Home](index.md)
-2. [Welcome Center](01-welcome/index.md)
+1. [JASYTI's Project Pass PMP - Home](content/02-structured/index.md)
+2. [Welcome Center](content/01-welcome/index.md)
 3. [Structured Exam Prep Course](02-structured/index.md)
 4. [Case Review - Project Pass PMP](03-case-study/index.md)
 5. [Go Through the Lore Door](04-the-lore-door/index.md)

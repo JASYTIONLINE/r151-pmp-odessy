@@ -219,4 +219,4 @@ TBP
 4. [PMP Interactive Glossary](5-glossary.md)
 5. [Site Map](6-site-map.md)
 ## Quick Links
-- [JASYTI's Project Pass PMP - Home](index.md)
+- [JASYTI's Project Pass PMP - Home](content/01-welcome/index.md)

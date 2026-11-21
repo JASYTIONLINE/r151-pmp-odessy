@@ -59,8 +59,8 @@ It feeds into the [Cost Baseline](./Cost-Baseline.md) and is referenced in the [
 - [[70-Budget-Audit-Checklist|Budget Audit Checklist]]
 - [[80-Cost-Performance-Trend-Chart|Cost Performance Trend Chart]]
 - [[90-Cost-Metrics-Glossary|Cost Metrics Glossary]]
-- [[index|Cost Management – Index]]
+- [[content/03-case-study/3-plan/1-artifacts/30-cost-managment-plan/index|Cost Management – Index]]
 - [[README|Cost Management – README]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/30-cost-managment-plan/index|Project PASS PMP – Home]]
 

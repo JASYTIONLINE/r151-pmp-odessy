@@ -63,8 +63,8 @@ To ensure that every use of PMI terminology within *The Last Gate* narrative is 
 - [[std-1-tlg-narrative-rulebook|The Last Gate Narrative Rulebook]]
 - [[tem-1-markdown-template-for-quartz-environments|Markdown Template for Quartz Environments]]
 - [[tem-2-tlg-backstory-template|The Last Gate Backstory Template]]
-- [[index|Writers Room – Index]]
+- [[content/03-case-study/3-plan/1-artifacts/40-quality-management-plan/80-writers-room/index|Writers Room – Index]]
 - [[README|Writers Room – README]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/40-quality-management-plan/80-writers-room/index|Project PASS PMP – Home]]
 

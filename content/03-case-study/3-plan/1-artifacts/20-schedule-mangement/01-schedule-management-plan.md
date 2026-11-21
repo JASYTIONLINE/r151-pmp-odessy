@@ -135,8 +135,8 @@ See: [Schedule Performance Report](./06-schedule-performance-report.md)
 - [[04-schedule-baseline|Schedule Baseline]]
 - [[05-schedule-performance-report|Schedule Performance Report]]
 - [[06-schedule-change-log|Schedule Change Log]]
-- [[index|Schedule Management – Index]]
+- [[content/03-case-study/3-plan/1-artifacts/20-schedule-mangement/index|Schedule Management – Index]]
 - [[README|Schedule Management – README]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/20-schedule-mangement/index|Project PASS PMP – Home]]
 

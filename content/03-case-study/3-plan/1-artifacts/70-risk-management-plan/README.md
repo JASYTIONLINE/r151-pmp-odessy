@@ -39,7 +39,7 @@ It draws from **Communications (60)** for triggers and reporting, and feeds **Qu
 | **[20-pro-risk-response-workflow.md](20-pro-risk-response-workflow.md)** | Step-by-step process for capturing, analyzing, and responding to risks. |
 | **[30-std-risk-types.md](30-std-risk-types.md)** | Standardizes risk categories for consistent tagging and reporting. |
 | **[40-log-risk-register.md](40-log-risk-register.md)** | Central log of identified risks, their owners, responses, and current status. |
-| **[index.md](index.md)** | Folder index and navigation hub. |
+| **[index.md](content/03-case-study/3-plan/1-artifacts/70-risk-management-plan/index.md)** | Folder index and navigation hub. |
 
 ---
 
@@ -59,7 +59,7 @@ It draws from **Communications (60)** for triggers and reporting, and feeds **Qu
 2. [Risk Response Workflow (20)](20-pro-risk-response-workflow.md)  
 3. [Risk Types Standard (30)](30-std-risk-types.md)  
 4. [Risk Register (40)](40-log-risk-register.md)  
-5. [Index](index.md)  
+5. [Index](content/03-case-study/3-plan/1-artifacts/70-risk-management-plan/index.md)  
 
 ---
 
@@ -84,4 +84,4 @@ It draws from **Communications (60)** for triggers and reporting, and feeds **Qu
 - [[40-log-risk-register|Risk Register]]
 - [[../60-communications-management-plan/index|Communications Management – Index]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/70-risk-management-plan/index|Project PASS PMP – Home]]

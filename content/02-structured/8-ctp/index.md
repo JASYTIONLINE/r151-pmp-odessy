@@ -31,7 +31,7 @@ shortcode: "[idx]"
 - [[1g-notes-and-activities|1G - Lesson 1 Notes and Activities]]
 
 ## Main Categories
-- [01- Visit the Welcome Center](01-welcome/index.md)
+- [01- Visit the Welcome Center](content/01-welcome/index.md)
 - [100 - Structured Study Guide›](02-structured/index.md)
 - [200- Case Study: Project Pass PMP›](03-case-study/3-plan/1-artifacts/index.md)
 - [300- Open the Lore Door ›](04-the-lore-door/index.md)

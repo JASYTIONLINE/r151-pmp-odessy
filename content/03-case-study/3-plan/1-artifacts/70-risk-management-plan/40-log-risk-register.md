@@ -58,4 +58,4 @@ This file tracks all known risks in the project, including their status, owner, 
 - [[40-log-risk-register|Risk Register]]
 - [[../60-communications-management-plan/index|Communications Management – Index]]
 - [[5-glossary|Glossary]]
-- [[index|Project PASS PMP – Home]]
+- [[content/03-case-study/3-plan/1-artifacts/70-risk-management-plan/index|Project PASS PMP – Home]]

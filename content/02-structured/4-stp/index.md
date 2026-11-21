@@ -41,9 +41,9 @@ These lessons align primarily with **Domain I – People** and **Domain II – P
 ## Quick Links
 1. [Glossary](5-glossary.md)
 2. [Site Map](6-site-map.md)
-3. [JASYTI's Project Pass PMP   - Home](index.md)
+3. [JASYTI's Project Pass PMP   - Home](content/02-structured/4-stp/index.md)
 ##  Main Categories
-1. [JASYTI's Project Pass PMP - Home](index.md)
+1. [JASYTI's Project Pass PMP - Home](content/02-structured/4-stp/index.md)
 2. [Structured Exam Prep Course](02-structured/index.md)
 3. [Case Review - Project Pass PMP](03-case-study/index.md)
 4. [Go Through the Lore Door](04-the-lore-door/index.md)
