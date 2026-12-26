@@ -22,14 +22,14 @@ It contains not just policies and spreadsheets, but a full-cost system, complete
 | Document | What it Teaches |
 |----------|------------------|
 | [Cost Management Plan](10-cost-management-plan.md) | Policy, controls, roles, governance |
-| [Cost Estimates](40-Cost-Estimates.md) | Bottom-up estimating logic |
-| [Cost Baseline](50-Cost-Baseline.md) | How budgets are locked and tracked |
-| [Funding Requirements](60-Funding-Requirements.md) | Financial pacing + milestone funding |
+| [Cost Estimates](40-cost-estimates.md) | Bottom-up estimating logic |
+| [Cost Baseline](50-cost-baseline.md) | How budgets are locked and tracked |
+| [Funding Requirements](60-funding-requirements.md) | Financial pacing + milestone funding |
 | [Cost Performance Report](20-cost-performance-report.md) | EVM metrics + budget health |
 | [Cost Change Log](30-cost-change-log.md) | Formal cost change control |
-| [Budget Audit Checklist](70-Budget-Audit-Checklist.md) | Gate-ready cost audit support |
-| [Performance Trend Chart](80-Cost-Performance-Trend-Chart.md) | Visual cost behavior over time |
-| [Metrics Glossary](90-Cost-Metrics-Glossary.md) | Plain-English exam-ready definitions |
+| [Budget Audit Checklist](70-budget-audit-checklist.md) | Gate-ready cost audit support |
+| [Performance Trend Chart](80-cost-performance-trend-chart.md) | Visual cost behavior over time |
+| [Metrics Glossary](90-cost-metrics-glossary.md) | Plain-English exam-ready definitions |
 
 ---
 
@@ -50,12 +50,12 @@ Use [index.md](repositories/r30-project-pass-pmp/contents/00-project-pass-pmp/30
 - [[10-cost-management-plan|Cost Management Plan — Project PASS PMP]]
 - [[20-cost-performance-report|Cost Performance Report]]
 - [[30-cost-change-log|Cost Change Log]]
-- [[40-Cost-Estimates|Cost Estimates]]
-- [[50-Cost-Baseline|Cost Baseline]]
-- [[60-Funding-Requirements|Funding Requirements]]
-- [[70-Budget-Audit-Checklist|Budget Audit Checklist]]
-- [[80-Cost-Performance-Trend-Chart|Cost Performance Trend Chart]]
-- [[90-Cost-Metrics-Glossary|Cost Metrics Glossary]]
+- [[40-cost-estimates|Cost Estimates]]
+- [[50-cost-baseline|Cost Baseline]]
+- [[60-funding-requirements|Funding Requirements]]
+- [[70-budget-audit-checklist|Budget Audit Checklist]]
+- [[80-cost-performance-trend-chart|Cost Performance Trend Chart]]
+- [[90-cost-metrics-glossary|Cost Metrics Glossary]]
 - [[content/03-case-study/3-plan/1-artifacts/30-cost-managment-plan/index|Cost Management – Index]]
 - [[README|Cost Management – README]]
 - [[5-glossary|Glossary]]

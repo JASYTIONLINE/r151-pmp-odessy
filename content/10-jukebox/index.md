@@ -38,7 +38,7 @@ I Promise!
 1. [Interactive Glossary](00-welcome/9-glossary.md)
 2. [Site Map](00-welcome/10-site-map.md)
 ##  Main Categories
-1. [JASYTI's Repo - Home](index.md)
+1. [JASYTI's Repo - Home](r2050-project-pmp/pmp-odyssey/content/10-jukebox/index.md)
 2. [Welcome Center](00-welcome/index.md)
 3. [Category 1](01-category-1/index.md)
 4. [Category 2](02-category-2/index.md)

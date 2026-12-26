@@ -46,8 +46,8 @@ Play them in order to feel the flow of performance measurement.
 <div class="grid">
 
   <div>
-    <img src="eva-img/eva-song1-planned-value–the-roadmap-beat-v1_cover.jpg" alt="Planned Value cover">
-    <audio controls src="eva-song1-planned-value–the-roadmap-beat-v1.mp3"></audio>
+    <img src="eva-img/eva-song1-planned-valuethe-roadmap-beat-v1-cover.jpg" alt="Planned Value cover">
+    <audio controls src="eva-song1-planned-valuethe-roadmap-beat-v1.mp3"></audio>
     <p><strong>1. Planned Value (PV)</strong><br>The work you *planned* to have done by now.</p>
   </div>
 
@@ -58,8 +58,8 @@ Play them in order to feel the flow of performance measurement.
   </div>
 
   <div>
-    <img src="eva-img/eva-song3-actual-cost–what-you-paid-v1_cover.jpg" alt="Actual Cost cover">
-    <audio controls src="eva-song3-actual-cost–what-you-paid-v1.mp3"></audio>
+    <img src="eva-img/eva-song3-actual-costwhat-you-paid-v1-cover.jpg" alt="Actual Cost cover">
+    <audio controls src="eva-song3-actual-costwhat-you-paid-v1.mp3"></audio>
     <p><strong>3. Actual Cost (AC)</strong><br>The amount you’ve *actually* spent to date.</p>
   </div>
 

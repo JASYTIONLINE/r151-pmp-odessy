@@ -74,7 +74,7 @@ Every PMI term, every acronym, every concept—explained in plain English and li
 - 3. [Case Review - Project Pass PMP](03-case-study/index.md)
 - 4. [Go Through the Lore Door](04-the-lore-door/index.md)
 - 5. [Explore Your Bonus Material](05-bonus/index.md)
-- 6. [Listen to The Music of PMP](06-music/Index.md)
+- 6. [Listen to The Music of PMP](06-music/index.md)
 
 
 

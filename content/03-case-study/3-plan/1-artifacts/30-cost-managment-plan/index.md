@@ -30,17 +30,17 @@ Start here. This document explains the entire system — how cost estimates are 
 
 ---
 
-### 📄 [[40-Cost-Estimates|Cost Estimates]]  
+### 📄 [[40-cost-estimates|Cost Estimates]]  
 Explore the breakdown of hours, effort, and costs by task or workstream. Learn how **bottom-up estimating** connects deliverables to dollars. All calculations feed the baseline:contentReference[oaicite:1]{index=1}.
 
 ---
 
-### 📄 [[50-Cost-Baseline|Cost Baseline]]  
+### 📄 [[50-cost-baseline|Cost Baseline]]  
 This is the **locked, approved budget**. It’s time-phased and tracked. Every cost performance report and change log references this file as the foundation for cost control:contentReference[oaicite:2]{index=2}.
 
 ---
 
-### 📄 [[60-Funding-Requirements|Funding Requirements]]  
+### 📄 [[60-funding-requirements|Funding Requirements]]  
 Not all funds are released at once. This file shows **when money is needed** across milestones and phases. It teaches financial pacing and resource timing in Agile and predictive projects:contentReference[oaicite:3]{index=3}.
 
 ---
@@ -59,17 +59,17 @@ This is your cost governance ledger. Every approved change — its reason, dolla
 
 ## Supporting Educational Tools
 
-### 📄 [[70-Budget-Audit-Checklist|Budget Audit Checklist]]  
+### 📄 [[70-budget-audit-checklist|Budget Audit Checklist]]  
 Before you close a project or pass a phase gate, this checklist ensures you've validated everything: estimates, approvals, reports, change records, and baseline compliance.
 
 ---
 
-### 📄 [[80-Cost-Performance-Trend-Chart|Cost Performance Trend Chart]]  
+### 📄 [[80-cost-performance-trend-chart|Cost Performance Trend Chart]]  
 This file shows **how your budget is behaving over time**. Track changes to CPI, EAC, and CV across reporting cycles. Visual trend spotting made simple.
 
 ---
 
-### 📄 [[90-Cost-Metrics-Glossary|Cost Metrics Glossary]]  
+### 📄 [[90-cost-metrics-glossary|Cost Metrics Glossary]]  
 Short, exam-ready definitions of CPI, CV, EAC, BAC, and more — in plain English. Links to where each metric appears in reports, plans, or performance dashboards.
 
 ---
@@ -87,12 +87,12 @@ Short, exam-ready definitions of CPI, CV, EAC, BAC, and more — in plain Englis
 - [[10-cost-management-plan|Cost Management Plan — Project PASS PMP]]
 - [[20-cost-performance-report|Cost Performance Report]]
 - [[30-cost-change-log|Cost Change Log]]
-- [[40-Cost-Estimates|Cost Estimates]]
-- [[50-Cost-Baseline|Cost Baseline]]
-- [[60-Funding-Requirements|Funding Requirements]]
-- [[70-Budget-Audit-Checklist|Budget Audit Checklist]]
-- [[80-Cost-Performance-Trend-Chart|Cost Performance Trend Chart]]
-- [[90-Cost-Metrics-Glossary|Cost Metrics Glossary]]
+- [[40-cost-estimates|Cost Estimates]]
+- [[50-cost-baseline|Cost Baseline]]
+- [[60-funding-requirements|Funding Requirements]]
+- [[70-budget-audit-checklist|Budget Audit Checklist]]
+- [[80-cost-performance-trend-chart|Cost Performance Trend Chart]]
+- [[90-cost-metrics-glossary|Cost Metrics Glossary]]
 - [[content/03-case-study/3-plan/1-artifacts/30-cost-managment-plan/index|Cost Management – Index]]
 - [[README|Cost Management – README]]
 - [[5-glossary|Glossary]]

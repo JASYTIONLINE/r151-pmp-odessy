@@ -36,7 +36,7 @@ It helps ensure that all **cost management processes** are in place, up to date,
 |----------|----------------|-------|
 | Has the [Cost Management Plan](10-cost-management-plan.md) been finalized and approved? | | |
 | Were estimates created using a documented method (e.g., bottom-up)? | | |
-| Are all work packages estimated in [Cost Estimates](40-Cost-Estimates.md)? | | |
+| Are all work packages estimated in [Cost Estimates](40-cost-estimates.md)? | | |
 | Are all rates, hours, and assumptions documented and current? | | |
 
 ---
@@ -45,10 +45,10 @@ It helps ensure that all **cost management processes** are in place, up to date,
 
 | Question | Yes / No / N/A | Notes |
 |----------|----------------|-------|
-| Has the [Cost Baseline](50-Cost-Baseline.md) been approved by the sponsor? | | |
+| Has the [Cost Baseline](50-cost-baseline.md) been approved by the sponsor? | | |
 | Is the baseline time-phased and traceable to the [Schedule Baseline](../20-schedule-management/04-schedule-baseline.md)? | | |
 | Are all cost changes recorded in the [Cost Change Log](30-cost-change-log.md)? | | |
-| Is the [Funding Requirements](60-Funding-Requirements.md) file aligned to the baseline? | | |
+| Is the [Funding Requirements](60-funding-requirements.md) file aligned to the baseline? | | |
 
 ---
 
@@ -86,12 +86,12 @@ It helps ensure that all **cost management processes** are in place, up to date,
 - [[10-cost-management-plan|Cost Management Plan — Project PASS PMP]]
 - [[20-cost-performance-report|Cost Performance Report]]
 - [[30-cost-change-log|Cost Change Log]]
-- [[40-Cost-Estimates|Cost Estimates]]
-- [[50-Cost-Baseline|Cost Baseline]]
-- [[60-Funding-Requirements|Funding Requirements]]
-- [[70-Budget-Audit-Checklist|Budget Audit Checklist]]
-- [[80-Cost-Performance-Trend-Chart|Cost Performance Trend Chart]]
-- [[90-Cost-Metrics-Glossary|Cost Metrics Glossary]]
+- [[40-cost-estimates|Cost Estimates]]
+- [[50-cost-baseline|Cost Baseline]]
+- [[60-funding-requirements|Funding Requirements]]
+- [[70-budget-audit-checklist|Budget Audit Checklist]]
+- [[80-cost-performance-trend-chart|Cost Performance Trend Chart]]
+- [[90-cost-metrics-glossary|Cost Metrics Glossary]]
 - [[content/03-case-study/3-plan/1-artifacts/30-cost-managment-plan/index|Cost Management – Index]]
 - [[README|Cost Management – README]]
 - [[5-glossary|Glossary]]

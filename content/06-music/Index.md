@@ -37,12 +37,12 @@ Each subfolder represents a concept turned into rhythm — a tool to help you *r
 ## Section Contents
 1.
 ##  Main Categories
-1. [JASYTI's Project Pass PMP - Home](content/06-music/Index.md)
+1. [JASYTI's Project Pass PMP - Home](content/06-music/index.md)
 2. [Welcome Center](content/01-welcome/index.md)
 3. [Structured Exam Prep Course](02-structured/index.md)
 4. [Case Review - Project Pass PMP](03-case-study/index.md)
 5. [Go Through the Lore Door](04-the-lore-door/index.md)
 6. [Explore Your Bonus Material](05-bonus/index.md)
-7. [Listen to The Music of PMP](06-music/Index.md)
+7. [Listen to The Music of PMP](06-music/index.md)
 
 

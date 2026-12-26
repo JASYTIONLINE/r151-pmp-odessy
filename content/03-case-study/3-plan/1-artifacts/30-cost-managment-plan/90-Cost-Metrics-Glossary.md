@@ -24,7 +24,7 @@ All definitions are aligned with PMI usage and directly referenced in:
 
 - [Cost Management Plan](10-cost-management-plan.md)  
 - [Cost Performance Report](20-cost-performance-report.md)  
-- [Cost Baseline](50-Cost-Baseline.md)  
+- [Cost Baseline](50-cost-baseline.md)  
 - [Schedule Performance Report](../20-schedule-management/05-schedule-performance-report.md)
 
 ---
@@ -76,7 +76,7 @@ Forecast of total project cost based on current spending trends.
 ---
 
 ### **7. Budget at Completion (BAC)**  
-The **total approved project budget**, based on the [Cost Baseline](50-Cost-Baseline.md).  
+The **total approved project budget**, based on the [Cost Baseline](50-cost-baseline.md).  
 Used as the target for completion.
 
 ---
@@ -105,12 +105,12 @@ Usually tracked separately but included in the cost baseline.
 - [[10-cost-management-plan|Cost Management Plan — Project PASS PMP]]
 - [[20-cost-performance-report|Cost Performance Report]]
 - [[30-cost-change-log|Cost Change Log]]
-- [[40-Cost-Estimates|Cost Estimates]]
-- [[50-Cost-Baseline|Cost Baseline]]
-- [[60-Funding-Requirements|Funding Requirements]]
-- [[70-Budget-Audit-Checklist|Budget Audit Checklist]]
-- [[80-Cost-Performance-Trend-Chart|Cost Performance Trend Chart]]
-- [[90-Cost-Metrics-Glossary|Cost Metrics Glossary]]
+- [[40-cost-estimates|Cost Estimates]]
+- [[50-cost-baseline|Cost Baseline]]
+- [[60-funding-requirements|Funding Requirements]]
+- [[70-budget-audit-checklist|Budget Audit Checklist]]
+- [[80-cost-performance-trend-chart|Cost Performance Trend Chart]]
+- [[90-cost-metrics-glossary|Cost Metrics Glossary]]
 - [[content/03-case-study/3-plan/1-artifacts/30-cost-managment-plan/index|Cost Management – Index]]
 - [[README|Cost Management – README]]
 - [[5-glossary|Glossary]]
